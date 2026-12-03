@@ -10,8 +10,8 @@ Scenarios
 
 You can configure alarm rules to customize monitored objects and notification policies and to learn connection status at any time.
 
-Procedure
----------
+Creating an Alarm Rule for Metric Monitoring
+--------------------------------------------
 
 #. Log in to the management console.
 
@@ -31,4 +31,21 @@ Procedure
 
    .. note::
 
-      For more information about alarm rules, see the *Cloud Eye User Guide*.
+      For more information about Direct Connect alarm rules, see `Creating an Alarm Rule <https://docs.otc.t-systems.com/usermanual/ces/en-us_topic_0084572213.html>`__ in the *Cloud Eye User Guide*.
+
+.. _dc_04_0803__section33779344113:
+
+Creating an Alarm Rule for Event Monitoring
+-------------------------------------------
+
+#. Log in to the management console.
+
+#. Select a region and a project.
+
+#. In the service list in the upper left corner of the page, choose **Management & Deployment** > **Cloud Eye**.
+
+#. In the navigation pane on the left, choose **Event Monitoring**. On the **Event Monitoring** page, click **Create Alarm Rule** and configure required parameters.
+
+#. Click **Create**.
+
+   For details about how to configure alarm rules, see `Creating an Alarm Rule <https://docs.otc.t-systems.com/usermanual/ces/en-us_topic_0084572213.html>`__ in the *Cloud Eye User Guide*.
